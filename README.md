@@ -218,9 +218,7 @@ This project is developed for educational and learning purposes to demonstrate P
 
 ## Author
 
-Semab Butt
-
-MPhil Sports and Physical Education Student
+Noor Semab 
 
 ---
 
