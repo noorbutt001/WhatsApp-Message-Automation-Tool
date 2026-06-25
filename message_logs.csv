@@ -1,0 +1,5 @@
+Timestamp,Phone,Message,Status,Remarks
+2026-06-25 07:11:56,+923708910106,"Hello, Welcome to our company home page!!",Failed,Invalid phone number
+2026-06-25 07:13:39,+919876543210,"Hello Ravi, welcome to Python! 🎉",Sent,Attempt 1
+2026-06-25 07:14:13,+919812345678,"Hello Anita, welcome to Data Science! 🎉",Sent,Attempt 1
+2026-06-25 07:14:47,+919900112233,"Hello Karan, welcome to Web Development! 🎉",Sent,Attempt 1

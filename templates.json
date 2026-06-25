@@ -1,0 +1,5 @@
+{
+    "welcome": "Hello {name}, welcome to {course}! 🎉",
+    "reminder": "Hi {name}, this is a reminder about your {course} class tomorrow.",
+    "offer": "Hey {name}! Get 20% OFF on {course}. Limited time only!"
+}

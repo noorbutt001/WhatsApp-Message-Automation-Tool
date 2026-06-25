@@ -1,0 +1,5 @@
+[
+  {"name": "Ravi", "phone": "+919876543210", "course": "Python"},
+  {"name": "Anita", "phone": "+919812345678", "course": "Data Science"},
+  {"name": "Karan", "phone": "+919900112233", "course": "Web Development"}
+]
